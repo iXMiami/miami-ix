@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /payment
+Disallow: /payment/
+Disallow: /forms.html
+Disallow: /client/
+Disallow: /desk/
+Disallow: /brief/
+
+Sitemap: https://miamiix.one/sitemap.xml

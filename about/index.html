@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miami iX | About</title>
+<meta name="description" content="Miami iX closes high-ticket deals for companies in the United States, with the structure of a great company, conducted every day from Miami.">
+<link rel="icon" href="/mix-v23.ico" sizes="any">
+<link rel="icon" href="/mix-v23.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/mix-v23-touch.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://miamiix.one/about/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Miami iX">
+<meta property="og:title" content="About | Miami iX"><meta property="og:description" content="Miami iX closes high-ticket deals for companies in the United States, with the structure of a great company, conducted every day from Miami.">
+<meta property="og:image" content="https://miamiix.one/og-image.jpg?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#000;--mute:#6b6b6b;--dim:#9a9a9a;--line:#e6e6e6;--line2:#d6d6d6;--sans:'Inter',system-ui,sans-serif;--disp:'Michroma','Inter',sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.label{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;align-items:center;gap:10px}
+.label:before{content:"";width:6px;height:6px;background:#000}
+h1,h2,h3{font-family:var(--disp);font-weight:400;letter-spacing:-.01em;line-height:1.12}
+h1 em,h2 em{font-style:normal;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 26px;font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;border:1px solid #000;transition:.25s;white-space:nowrap}
+.btn-k{background:#000;color:#fff}.btn-k:hover{background:#fff;color:#000}
+#hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+#hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo svg{height:30px;width:auto;display:block;color:#000}
+#hdr nav{display:flex;align-items:center;gap:30px}#hdr nav a{font-size:14px;color:var(--mute);white-space:nowrap}#hdr nav a:hover,#hdr nav a.cur{color:#000}
+#hdr .btn{padding:11px 18px;font-size:12px}
+.lng{display:inline-flex;border:1px solid var(--line2)}.lng button{font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:8px 10px;color:var(--mute)}.lng button.on{background:#000;color:#fff}
+section{padding:110px 0;border-top:1px solid var(--line)}
+.hero{border:0;padding:120px 0 100px}
+.hero h1{font-size:clamp(30px,3.6vw,54px);margin-top:26px;max-width:980px}
+.hero h1 em{display:block;margin-top:6px}
+.hero p{margin-top:28px;max-width:640px;font-size:19px;color:#333}
+.fd{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.fd img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:grayscale(1)}
+.fd h2{font-size:clamp(26px,2.8vw,40px);margin-top:20px}
+.fd .role{margin-top:8px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.fd blockquote{margin-top:28px;font-size:19px;line-height:1.6;color:#333;border-left:2px solid #000;padding-left:22px}
+.bel h2{font-size:clamp(26px,3vw,44px);margin-top:20px}
+.cards{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.cards>div{padding:34px 28px}.cards>div+div{border-left:1px solid var(--line)}
+.cards h3{font-size:19px;margin-bottom:12px}.cards p{font-size:16px;color:var(--mute)}
+.cta{text-align:center}.cta h2{font-size:clamp(26px,3vw,44px)}.cta p{margin:18px auto 34px;max-width:560px;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:56px 0 40px}
+.f-g{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+footer .logo svg{height:36px}footer .tag{margin-top:16px;font-family:var(--disp);font-size:15px;color:var(--mute)}
+footer nav{display:flex;gap:26px;font-size:14px;color:var(--mute)}
+.f-b{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+@media (max-width:1100px){#hdr nav a{display:none}}
+@media (max-width:900px){.fd{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.cards>div+div{border-left:0;border-top:1px solid var(--line)}}
+@media (max-width:720px){.wrap{padding:0 18px}section{padding:80px 0}.hero{padding:80px 0}#hdr nav{gap:12px}.btn{padding:14px 18px;font-size:12px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000"/></linearGradient>
+<symbol id="mark" viewBox="0 0 419 89"><g transform="scale(1 .82)"><g fill="currentColor"><polygon points="0,60 0,0 18,0 55,33 92,0 110,0 110,60 97,60 97,12.3 55,52 13,12.3 13,60"/><rect x="129" y="0" width="13" height="60"/><polygon points="160,60 201,0 219,0 260,60 242,60 210,13 178,60"/><polygon points="278,60 278,0 296,0 333,33 370,0 388,0 388,60 375,60 375,12.3 333,52 291,12.3 291,60"/><rect x="406" y="0" width="13" height="60"/><rect x="361" y="76" width="7" height="7"/><rect x="361" y="87" width="7" height="21"/><polygon points="375,76 385,76 419,108 409,108"/><polygon points="419,76 409,76 375,108 385,108"/></g><polygon points="40,92.3 353,90.9 353,93.7" fill="url(#lg)"/></g></symbol>
+</defs></svg>
+<header id="hdr"><div class="wrap">
+ <a href="/" class="logo" aria-label="Miami iX"><svg viewBox="0 0 419 89"><use href="#mark"/></svg></a>
+ <nav>
+  <a href="/#structure">The structure</a>
+  <a href="/#conduct">How we close</a>
+  <a href="/about/" class="cur">About</a>
+  <span class="lng" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="pt">PT</button><button type="button" data-l="es">ES</button></span>
+  <a class="btn btn-k" href="/#mia">Request access</a>
+ </nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+ <div class="label">About Miami iX</div>
+ <h1>We close high-ticket deals.<em>With the structure of a great company.</em></h1>
+ <p>Miami iX is based in Miami, Florida, and works with companies operating in the United States. We build the structure America's largest companies use to close high-value agreements inside our clients' companies, and we conduct it every day. Our clients approve and sign.</p>
+</div></div>
+<section><div class="wrap fd">
+ <img src="/about/marcos-vorn.jpg" width="1400" height="933" alt="Marcos Vorn, Founder and CEO of Miami iX, in Miami">
+ <div>
+  <div class="label">Founder</div>
+  <h2>Marcos Vorn</h2>
+  <div class="role">Founder &amp; CEO</div>
+  <blockquote>Over twenty years in technology, business strategy and high-ticket negotiation. I've spent my career conducting complex negotiations, and every structure Miami iX builds carries that experience. Each one is designed personally, and conducted every day.</blockquote>
+ </div>
+</div></section>
+<section class="bel"><div class="wrap">
+ <div class="label">What we believe</div>
+ <h2>Great companies don't run on effort.<br><em>They run on structure.</em></h2>
+ <div class="cards">
+  <div><h3>Structure, not effort.</h3><p>The largest companies never depended on one person. Every step has an owner, and nothing waits for anyone.</p></div>
+  <div><h3>Conducted, not handed over.</h3><p>We don't deliver a tool for you to run. We conduct the structure inside your company, every day.</p></div>
+  <div><h3>By private evaluation.</h3><p>Not every company is accepted. A structure only belongs where every client represents significant value.</p></div>
+ </div>
+</div></section>
+<section class="cta"><div class="wrap">
+ <h2>Find out if your company qualifies.</h2>
+ <p>Talk to Mia. She'll learn about your company and arrange a private evaluation with Marcos and our team.</p>
+ <a class="btn btn-k" href="/#mia">Request access <span class="ar">→</span></a>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <div class="f-g">
+  <div><a href="/" class="logo" aria-label="Miami iX"><svg viewBox="0 0 419 89"><use href="#mark"/></svg></a><p class="tag">Your high-ticket deals, closed.</p></div>
+  <nav><a href="/#mia">Talk to Mia</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+ </div>
+ <div class="f-b"><span>© 2026 Miami iX Corp · Miami, Florida, USA</span></div>
+</div></footer>
+<script>
+(()=>{const TX={"pt": {"The structure": "A estrutura", "How we close": "Como fechamos", "About": "Sobre", "Request access": "Solicitar acesso", "About Miami iX": "Sobre a Miami iX", "We close high-ticket deals.<em>With the structure of a great company.</em>": "Nós fechamos negócios high ticket.<em>Com a estrutura de uma grande empresa.</em>", "Miami iX is based in Miami, Florida, and works with companies operating in the United States. We build the structure America's largest companies use to close high-value agreements inside our clients' companies, and we conduct it every day. Our clients approve and sign.": "A Miami iX fica em Miami, na Flórida, e trabalha com empresas que atuam nos Estados Unidos. Construímos, dentro da empresa dos nossos clientes, a estrutura que as maiores empresas da América usam para fechar acordos de alto valor, e a conduzimos todos os dias. Nossos clientes aprovam e assinam.", "Founder": "Fundador", "Over twenty years in technology, business strategy and high-ticket negotiation. I've spent my career conducting complex negotiations, and every structure Miami iX builds carries that experience. Each one is designed personally, and conducted every day.": "Mais de vinte anos em tecnologia, estratégia de negócios e negociação high ticket. Passei a carreira conduzindo negociações complexas, e cada estrutura que a Miami iX constrói carrega essa experiência. Cada uma é desenhada pessoalmente e conduzida todos os dias.", "What we believe": "No que acreditamos", "Great companies don't run on effort.<br><em>They run on structure.</em>": "Grandes empresas não funcionam no esforço.<br><em>Funcionam na estrutura.</em>", "Structure, not effort.": "Estrutura, não esforço.", "The largest companies never depended on one person. Every step has an owner, and nothing waits for anyone.": "As maiores empresas nunca dependeram de uma pessoa só. Cada etapa tem um dono, e nada fica esperando ninguém.", "Conducted, not handed over.": "Conduzida, não entregue.", "We don't deliver a tool for you to run. We conduct the structure inside your company, every day.": "Não entregamos uma ferramenta para você operar. Conduzimos a estrutura dentro da sua empresa, todos os dias.", "By private evaluation.": "Por avaliação privada.", "Not every company is accepted. A structure only belongs where every client represents significant value.": "Nem toda empresa é aceita. Uma estrutura só faz sentido onde cada cliente representa um valor significativo.", "Find out if your company qualifies.": "Descubra se a sua empresa se qualifica.", "Talk to Mia. She'll learn about your company and arrange a private evaluation with Marcos and our team.": "Fale com a Mia. Ela vai conhecer a sua empresa e marcar uma avaliação privada com o Marcos e o nosso time.", "Request access <span class=\"ar\">→</span>": "Solicitar acesso <span class=\"ar\">→</span>", "Your high-ticket deals, closed.": "Seus negócios high ticket, fechados.", "Talk to Mia": "Fale com a Mia", "Privacy": "Privacidade", "Terms": "Termos", "© 2026 Miami iX Corp · Miami, Florida, USA": "© 2026 Miami iX Corp · Miami, Flórida, EUA"}, "es": {"The structure": "La estructura", "How we close": "Cómo cerramos", "About": "Nosotros", "Request access": "Solicitar acceso", "About Miami iX": "Sobre Miami iX", "We close high-ticket deals.<em>With the structure of a great company.</em>": "Cerramos negocios high ticket.<em>Con la estructura de una gran empresa.</em>", "Miami iX is based in Miami, Florida, and works with companies operating in the United States. We build the structure America's largest companies use to close high-value agreements inside our clients' companies, and we conduct it every day. Our clients approve and sign.": "Miami iX tiene su sede en Miami, Florida, y trabaja con empresas que operan en Estados Unidos. Construimos, dentro de la empresa de nuestros clientes, la estructura que las empresas más grandes de América usan para cerrar acuerdos de alto valor, y la conducimos todos los días. Nuestros clientes aprueban y firman.", "Founder": "Fundador", "Over twenty years in technology, business strategy and high-ticket negotiation. I've spent my career conducting complex negotiations, and every structure Miami iX builds carries that experience. Each one is designed personally, and conducted every day.": "Más de veinte años en tecnología, estrategia de negocios y negociación high ticket. He pasado mi carrera conduciendo negociaciones complejas, y cada estructura que Miami iX construye lleva esa experiencia. Cada una se diseña personalmente y se conduce todos los días.", "What we believe": "En lo que creemos", "Great companies don't run on effort.<br><em>They run on structure.</em>": "Las grandes empresas no funcionan con esfuerzo.<br><em>Funcionan con estructura.</em>", "Structure, not effort.": "Estructura, no esfuerzo.", "The largest companies never depended on one person. Every step has an owner, and nothing waits for anyone.": "Las empresas más grandes nunca dependieron de una sola persona. Cada etapa tiene un dueño, y nada espera a nadie.", "Conducted, not handed over.": "Conducida, no entregada.", "We don't deliver a tool for you to run. We conduct the structure inside your company, every day.": "No entregamos una herramienta para que tú la operes. Conducimos la estructura dentro de tu empresa, todos los días.", "By private evaluation.": "Por evaluación privada.", "Not every company is accepted. A structure only belongs where every client represents significant value.": "No todas las empresas son aceptadas. Una estructura solo tiene sentido donde cada cliente representa un valor significativo.", "Find out if your company qualifies.": "Descubre si tu empresa califica.", "Talk to Mia. She'll learn about your company and arrange a private evaluation with Marcos and our team.": "Habla con Mia. Ella conocerá tu empresa y agendará una evaluación privada con Marcos y nuestro equipo.", "Request access <span class=\"ar\">→</span>": "Solicitar acceso <span class=\"ar\">→</span>", "Your high-ticket deals, closed.": "Tus negocios high ticket, cerrados.", "Talk to Mia": "Habla con Mia", "Privacy": "Privacidad", "Terms": "Términos", "© 2026 Miami iX Corp · Miami, Florida, USA": "© 2026 Miami iX Corp · Miami, Florida, EE. UU."}},TT={"en": "About | Miami iX", "pt": "Sobre | Miami iX", "es": "Nosotros | Miami iX"};let L='en';
+const nodes=[...document.querySelectorAll('header nav a,main h1,main h2,main h3,main p,main .label,main blockquote,main .btn,footer p,footer nav a,footer .f-b span')].filter(e=>{const h=e.innerHTML.trim();if(TX.pt[h]===undefined)return false;e.dataset.en=h;return true});
+function apply(l){L=['en','pt','es'].includes(l)?l:'en';document.documentElement.lang=L;nodes.forEach(e=>{e.innerHTML=L==='en'?e.dataset.en:(TX[L][e.dataset.en]||e.dataset.en)});document.title='Miami iX | About';
+ document.querySelectorAll('.lng button').forEach(b=>b.classList.toggle('on',b.dataset.l===L));try{localStorage.setItem('mix-lang',L)}catch(e){}}
+let init='en';try{const s=localStorage.getItem('mix-lang');if(s)init=s}catch(e){}const q=new URLSearchParams(location.search).get('lang');if(q)init=q;
+document.querySelectorAll('.lng button').forEach(b=>b.addEventListener('click',()=>apply(b.dataset.l)));apply(init);})();
+</script>
+<script type="importmap">{"imports":{"three":"/vendor/three.module.min.js?v=170"}}</script>
+<script type="module" src="/hero3d.js?v=7"></script>
+</body>
+</html>
