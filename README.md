@@ -26,3 +26,6 @@ Chaves de API nunca entram neste repositório: ficam nas variáveis de ambiente 
 
 ## Origem
 Cópia fiel do que estava publicado em miamiix.one em 03/12/2026. Regras do site: sempre em inglês (URLs e pastas), ver a skill `miami-ix-conceito` no repo `miami-ix-claude`.
+
+## Central de projetos
+Índice de todos os projetos do Marcos, regras de trabalho e histórico: [iXMiami/ixmiami-hub](https://github.com/iXMiami/ixmiami-hub).
