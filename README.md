@@ -16,6 +16,7 @@ Site da Miami iX: estrutura de vendas de uma grande corporação para negócios 
 | `hero3d.js`, `net.js`, `vendor/` | Animação 3D (three.js) |
 | `mia-voice.js`, `mia-stage.js`, `mia-avatar.jpg` | Mia (voz e chat) |
 | `film/` | Filme e pôster da home |
+| `AGENTS.md` | Guia rápido para ferramentas de IA (Claude, Grok Build, Cursor) |
 | `docs/` | Identidade visual, decisões e notas |
 
 ## O que ainda falta aqui
