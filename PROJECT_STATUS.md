@@ -2,6 +2,8 @@
 
 Atualizado em 2026-12-05 por Claude Code, a pedido do Marcos (MIAMI SYNC). Os fatos abaixo foram conferidos nesta data, só com leitura no Netlify e no site no ar.
 
+> **Atualização 2026-12-05 (decisão do Marcos):** a fonte completa do site no ar, com a v100b e a v102 não publicada, agora fica num repositório privado próprio de produção, e é lá que está a referência operacional. Este repositório público continua como cópia parcial de 03/12, não é a origem do deploy e a visibilidade dele não mudou. As pendências 1 e 2 abaixo estão resolvidas.
+
 ## Identificação
 
 - Projeto: site institucional da Miami iX, com a Mia (chat e voz), o portal de clientes e a página de pagamento.
