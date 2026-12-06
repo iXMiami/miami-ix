@@ -1,3 +1,5 @@
+A governança carregada na sessão do operador prevalece sobre este arquivo em prévia, assinatura e publicação. Não copie essa governança para cá.
+
 # Guia para agentes de IA (Claude, Grok Build, Cursor, Codex)
 
 **Projeto:** site da Miami iX (miamiix.one), empresa do Marcos (dono da conta iXMiami). Fale com ele em português brasileiro; o site é sempre em inglês (URLs e pastas em inglês, ex. `/client/`).
